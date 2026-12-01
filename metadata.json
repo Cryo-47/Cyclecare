@@ -1,0 +1,8 @@
+{
+  "name": "CycleCare - Salud Femenina & Bienestar Metabólico",
+  "description": "PWA integral para seguimiento menstrual, fertilidad, síntomas, hábitos de salud y predicción de riesgos metabólicos y hormonales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

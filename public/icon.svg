@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2" />
+      <stop offset="50%" stop-color="#ffe4e6" />
+      <stop offset="100%" stop-color="#fecdd3" />
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="50%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#9f1239" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <rect width="512" height="512" rx="128" fill="#ffffff" />
+  <circle cx="256" cy="256" r="236" fill="url(#bg)" />
+
+  <!-- Outer Orbit Rings representing the cycle -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#fda4af" stroke-width="4" stroke-dasharray="8 8" opacity="0.6" />
+  <circle cx="256" cy="76" r="14" fill="#f43f5e" />
+  <circle cx="436" cy="256" r="10" fill="#fb7185" opacity="0.8" />
+  <circle cx="256" cy="436" r="12" fill="#10b981" />
+  <circle cx="76" cy="256" r="10" fill="#a855f7" opacity="0.8" />
+
+  <!-- Main Floral / Cycle Drop Heart Symbol -->
+  <g filter="url(#shadow)" transform="translate(256, 256)">
+    <!-- Central blooming petal / drop -->
+    <path d="M 0 -110 C 65 -30 110 30 110 85 C 110 145 60 185 0 185 C -60 185 -110 145 -110 85 C -110 30 -65 -30 0 -110 Z" fill="url(#primaryGrad)" />
+    
+    <!-- Inner heart/crescent fold -->
+    <path d="M 0 -70 C 45 -10 75 35 75 75 C 75 115 42 145 0 145 C -42 145 -75 115 -75 75 C -75 35 -45 -10 0 -70 Z" fill="#ffffff" opacity="0.95" />
+
+    <!-- Core Vitality Leaf / Balance Drop -->
+    <path d="M 0 -35 C 28 5 45 35 45 60 C 45 85 25 105 0 105 C -25 105 -45 85 -45 60 C -45 35 -28 5 0 -35 Z" fill="url(#primaryGrad)" />
+
+    <!-- Metabolic green leaf accent -->
+    <path d="M 12 15 C 38 12 55 -5 65 -25 C 65 -2 52 25 28 35 Z" fill="url(#accentGrad)" />
+  </g>
+</svg>
